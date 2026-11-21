@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-14T12:56:58.362Z",
+  "generatedAt": "2026-11-21T14:11:19.840Z",
   "source": "https://darebee.com",
   "regions": {
     "full": {
@@ -2748,6 +2748,11 @@
       "query": "abs",
       "workouts": [
         {
+          "slug": "spire-workout",
+          "title": "Spire Workout",
+          "image": "/images/workouts/spire-workout-intro.jpg"
+        },
+        {
           "slug": "core-compass-workout",
           "title": "Core Compass Workout",
           "image": "/images/workouts/core-compass-workout-intro.jpg"
@@ -3439,6 +3444,11 @@
       "query": "lower-body",
       "workouts": [
         {
+          "slug": "ridgeline-workout",
+          "title": "Ridgeline Workout",
+          "image": "/images/workouts/ridgeline-workout-intro.jpg"
+        },
+        {
           "slug": "hip-pockets-workout",
           "title": "Hip Pockets Workout",
           "image": "/images/workouts/hip-pockets-workout-intro.jpg"
@@ -4029,6 +4039,11 @@
       "label": "Upper Body",
       "query": "upper-body",
       "workouts": [
+        {
+          "slug": "foundry-workout",
+          "title": "Foundry Workout",
+          "image": "/images/workouts/foundry-workout-intro.jpg"
+        },
         {
           "slug": "neck-strength-workout",
           "title": "Neck Strength Workout",
