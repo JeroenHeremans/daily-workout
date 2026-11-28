@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-21T14:11:19.840Z",
+  "generatedAt": "2026-11-28T15:01:01.243Z",
   "source": "https://darebee.com",
   "regions": {
     "full": {
@@ -827,6 +827,11 @@
           "image": "/images/workouts/baba-yaga-workout-intro.jpg"
         },
         {
+          "slug": "standing-desk-workout",
+          "title": "Standing Desk Workout",
+          "image": "/images/workouts/standing-desk-workout-intro.jpg"
+        },
+        {
           "slug": "dragoon-workout",
           "title": "Dragoon Workout",
           "image": "/images/workouts/dragoon-workout-intro.jpg"
@@ -860,6 +865,11 @@
           "slug": "greek-god-workout",
           "title": "Greek God Workout",
           "image": "/images/workouts/greek-god-workout-intro.jpg"
+        },
+        {
+          "slug": "greek-goddess-workout",
+          "title": "Greek Goddess Workout",
+          "image": "/images/workouts/greek-goddess-workout-intro.jpg"
         },
         {
           "slug": "forever-young-workout",
@@ -2647,11 +2657,6 @@
           "image": "/images/workouts/sherlock-workout-intro.jpg"
         },
         {
-          "slug": "unplugged-workout",
-          "title": "Unplugged Workout",
-          "image": "/images/workouts/unplugged-workout-intro.jpg"
-        },
-        {
           "slug": "vikings-workout",
           "title": "Vikings Workout",
           "image": "/images/workouts/vikings-workout-intro.jpg"
@@ -3213,6 +3218,11 @@
           "image": "/images/workouts/abs-fold-workout-intro.jpg"
         },
         {
+          "slug": "back-and-core-workout",
+          "title": "Back & Core Workout",
+          "image": "/images/workouts/back-and-core-workout-intro.jpg"
+        },
+        {
           "slug": "planche-prep-workout",
           "title": "Planche Prep Workout",
           "image": "/images/workouts/planche-prep-workout-intro.jpg"
@@ -3271,11 +3281,6 @@
           "slug": "killer-core-workout",
           "title": "Killer Core Workout",
           "image": "/images/workouts/killer-core-workout-intro.jpg"
-        },
-        {
-          "slug": "carver-workout",
-          "title": "Carver Workout",
-          "image": "/images/workouts/carver-workout-intro.jpg"
         },
         {
           "slug": "abs-and-core-workout",
@@ -3619,19 +3624,9 @@
           "image": "/images/workouts/ballerina-workout-intro.jpg"
         },
         {
-          "slug": "standing-desk-workout",
-          "title": "Standing Desk Workout",
-          "image": "/images/workouts/standing-desk-workout-intro.jpg"
-        },
-        {
           "slug": "everybody-squats-now-workout",
           "title": "Everybody Squats Now Workout",
           "image": "/images/workouts/everybody-squats-now-workout-intro.jpg"
-        },
-        {
-          "slug": "greek-goddess-workout",
-          "title": "Greek Goddess Workout",
-          "image": "/images/workouts/greek-goddess-workout-intro.jpg"
         },
         {
           "slug": "sculpted-legs-workout",
@@ -3677,11 +3672,6 @@
           "slug": "goblin-mode-workout",
           "title": "Goblin Mode Workout",
           "image": "/images/workouts/goblin-mode-workout-intro.jpg"
-        },
-        {
-          "slug": "tight-hips-workout",
-          "title": "Tight Hips Workout",
-          "image": "/images/workouts/tight-hips-workout-intro.jpg"
         },
         {
           "slug": "strength-and-balance-workout",
@@ -3939,6 +3929,11 @@
           "image": "/images/workouts/glutes-quads-hamstrings-calves-workout-intro.jpg"
         },
         {
+          "slug": "carver-workout",
+          "title": "Carver Workout",
+          "image": "/images/workouts/carver-workout-intro.jpg"
+        },
+        {
           "slug": "power-squat-workout",
           "title": "Power Squat Workout",
           "image": "/images/workouts/power-squat-workout-intro.jpg"
@@ -4019,11 +4014,6 @@
           "image": "/images/workouts/six-oclock-workout-intro.jpg"
         },
         {
-          "slug": "origami-workout",
-          "title": "Origami Workout",
-          "image": "/images/workouts/origami-workout-intro.jpg"
-        },
-        {
           "slug": "legday-workout",
           "title": "Legday Workout",
           "image": "/images/workouts/legday-workout-intro.jpg"
@@ -4039,6 +4029,11 @@
       "label": "Upper Body",
       "query": "upper-body",
       "workouts": [
+        {
+          "slug": "bulwark-workout",
+          "title": "Bulwark Workout",
+          "image": "/images/workouts/bulwark-workout-intro.jpg"
+        },
         {
           "slug": "foundry-workout",
           "title": "Foundry Workout",
@@ -4605,11 +4600,6 @@
           "image": "/images/workouts/hang-in-there-workout-intro.jpg"
         },
         {
-          "slug": "cozy-up-sofa-workout",
-          "title": "Cozy Up Workout",
-          "image": "/images/workouts/cozy-up-sofa-workout-intro.jpg"
-        },
-        {
           "slug": "dexterity-workout",
           "title": "Dexterity Workout",
           "image": "/images/workouts/dexterity-workout-intro.jpg"
@@ -4968,11 +4958,6 @@
           "slug": "front-lever-prep-workout",
           "title": "Front Lever Prep Workout",
           "image": "/images/workouts/front-lever-prep-workout-intro.jpg"
-        },
-        {
-          "slug": "back-and-core-workout",
-          "title": "Back & Core Workout",
-          "image": "/images/workouts/back-and-core-workout-intro.jpg"
         },
         {
           "slug": "arm-shred-workout",
