@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T18:25:35.040Z",
+  "generatedAt": "2026-12-12T21:32:12.629Z",
   "source": "https://darebee.com",
   "regions": {
     "full": {
@@ -2753,6 +2753,11 @@
       "query": "abs",
       "workouts": [
         {
+          "slug": "side-hustle-workout",
+          "title": "Side Hustle Workout",
+          "image": "/images/workouts/side-hustle-workout-intro.jpg"
+        },
+        {
           "slug": "spire-workout",
           "title": "Spire Workout",
           "image": "/images/workouts/spire-workout-intro.jpg"
@@ -3448,6 +3453,11 @@
       "label": "Lower Body",
       "query": "lower-body",
       "workouts": [
+        {
+          "slug": "thighs-the-limit-workout",
+          "title": "Thigh's the Limit Workout",
+          "image": "/images/workouts/thighs-the-limit-workout-intro.jpg"
+        },
         {
           "slug": "ridgeline-workout",
           "title": "Ridgeline Workout",
