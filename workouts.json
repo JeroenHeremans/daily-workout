@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T21:32:12.629Z",
+  "generatedAt": "2026-12-19T11:28:44.050Z",
   "source": "https://darebee.com",
   "regions": {
     "full": {
@@ -2752,6 +2752,11 @@
       "label": "Abs",
       "query": "abs",
       "workouts": [
+        {
+          "slug": "back-pain-fix-strength-workout",
+          "title": "Back Pain Fix Strength Workout",
+          "image": "/images/workouts/back-pain-fix-strength-workout-intro.jpg"
+        },
         {
           "slug": "side-hustle-workout",
           "title": "Side Hustle Workout",
