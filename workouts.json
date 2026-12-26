@@ -1,11 +1,16 @@
 {
-  "generatedAt": "2026-12-19T11:28:44.050Z",
+  "generatedAt": "2026-12-26T12:25:04.290Z",
   "source": "https://darebee.com",
   "regions": {
     "full": {
       "label": "Full Body",
       "query": "full-body",
       "workouts": [
+        {
+          "slug": "payload-workout",
+          "title": "Payload Workout",
+          "image": "/images/workouts/payload-workout-intro.jpg"
+        },
         {
           "slug": "buffering-workout",
           "title": "Buffering Workout",
@@ -1632,11 +1637,6 @@
           "image": "/images/workouts/silent-workout-intro.jpg"
         },
         {
-          "slug": "because-cake-workout",
-          "title": "Because Cake Workout",
-          "image": "/images/workouts/because-cake-workout-intro.jpg"
-        },
-        {
           "slug": "total-body-workout",
           "title": "No-Equipment Total Body Workout",
           "image": "/images/workouts/total-body-workout-intro.jpg"
@@ -3076,6 +3076,11 @@
           "slug": "abs-please-workout",
           "title": "Abs, Please Workout",
           "image": "/images/workouts/abs-please-workout-intro.jpg"
+        },
+        {
+          "slug": "because-cake-workout",
+          "title": "Because Cake Workout",
+          "image": "/images/workouts/because-cake-workout-intro.jpg"
         },
         {
           "slug": "super-abs-workout",
