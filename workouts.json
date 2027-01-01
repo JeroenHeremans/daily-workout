@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T12:25:04.290Z",
+  "generatedAt": "2027-01-01T14:29:21.112Z",
   "source": "https://darebee.com",
   "regions": {
     "full": {
@@ -3463,6 +3463,11 @@
       "label": "Lower Body",
       "query": "lower-body",
       "workouts": [
+        {
+          "slug": "rather-a-lot-of-squats-workout",
+          "title": "Rather a Lot of Squats Workout",
+          "image": "/images/workouts/rather-a-lot-of-squats-workout-intro.jpg"
+        },
         {
           "slug": "thighs-the-limit-workout",
           "title": "Thigh's the Limit Workout",
